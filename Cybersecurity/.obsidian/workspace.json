@@ -1,0 +1,337 @@
+{
+  "main": {
+    "id": "75cb85c435f56005",
+    "type": "split",
+    "children": [
+      {
+        "id": "c1a1b984217af5e3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f845396b566f9631",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Theory/Incident Management.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Incident Management"
+            }
+          },
+          {
+            "id": "1f3667924e44a37b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Core Theory/CyberSecurity.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "CyberSecurity"
+            }
+          },
+          {
+            "id": "f3e655ffa7540e29",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Cybersecurity Tools/Nmap/Nmap Commands.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Nmap Commands"
+            }
+          },
+          {
+            "id": "5d92cf936f8ce1e6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Fundamental Concepts/Basic/2.1 Risk Matrix.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2.1 Risk Matrix"
+            }
+          },
+          {
+            "id": "34903dabb3431b97",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Guidelines/Security Architecture.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Security Architecture"
+            }
+          },
+          {
+            "id": "b3e14f546efc4210",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Guidelines/Security Models.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Security Models"
+            }
+          },
+          {
+            "id": "adb973b588eaf6f4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Guidelines/Cloud Security and Virtualization.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Cloud Security and Virtualization"
+            }
+          },
+          {
+            "id": "bf14e150524ec832",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Applied Cryptography.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Applied Cryptography"
+            }
+          }
+        ],
+        "currentTab": 7
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "3c2bb361ec1466ef",
+    "type": "split",
+    "children": [
+      {
+        "id": "66d069991eb29618",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6dc8b8504fdae935",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "97c7b5938b506c33",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "7ced9c2fae87c07e",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "236cc620a2869b71",
+    "type": "split",
+    "children": [
+      {
+        "id": "84f5065c5438e56c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "57ee756c648537ae",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Guidelines/Secure Development Life Cycle.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "72ba4c8d8bd46fdf",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "513a55abe9b9f67c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "229c4c10b4a8e929",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "bb8bcc147df95dcd",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "bf14e150524ec832",
+  "lastOpenFiles": [
+    "Guidelines/Security Architecture.md",
+    "Guidelines/Secure Development Life Cycle.md",
+    "Applied Cryptography.md",
+    "Guidelines/Saltzer and Schroeder principles.md",
+    "Guidelines/Zero Trust Architecture.md",
+    "Guidelines/Security Models.md",
+    "Guidelines/Cloud Security and Virtualization.md",
+    "Guidelines/Advanced Management of Incident Recovery.md",
+    "Concepts to study.md",
+    "Guidelines/Security Evolution.md",
+    "Guidelines/Incident Management.md",
+    "Recommendations.md",
+    "Fundamental Concepts/Basic/1. What is a CyberSecurity (and CIA).md",
+    "Fundamental Concepts/Basic/1.1 Types of Cybersecurity.md",
+    "Fundamental Concepts/Basic/1.1.1 Network Security.md",
+    "Pasted image 20261120153456.png",
+    "Pasted image 20261120153115.png",
+    "Fundamental Concepts/Basic/2.3 Risk assessment.md",
+    "Fundamental Concepts/Basic/2. Risks concepts.md",
+    "Fundamental Concepts/Basic/1.3 Fields of Cybersecurity (Jobs).md",
+    "Fundamental Concepts/Basic/1.1.3 Cloud Security.md",
+    "Fundamental Concepts/Basic/1.2 Layers of Cybersecurity.md",
+    "Fundamental Concepts/Basic/1.1.2 Information Security.md",
+    "Fundamental Concepts/Basic/4. Cyber Threats concepts.md",
+    "imgs/Pasted image 20261015120814.png",
+    "imgs/Pasted image 20261015120749.png",
+    "imgs/Hyperproof_What-is-cyber-risk_blog_How-to-perform-a-cybersecurity-risk-assessment-1024x732.webp",
+    "imgs/container-what-is-container-1110x961.avif",
+    "Fundamental Concepts/Basic/2.1 Risk Matrix.md",
+    "Risk Matrix.webp",
+    "the-enterprise-defense-model-9-core-types-of-cybersecurity.webp",
+    "Untitled 1.md",
+    "Fundamental Concepts/Basic/2.2 Risks cost (ALE).md",
+    "Fundamental Concepts/Basic/3. Controls.md",
+    "Fundamental Concepts/Basic/Types of Cybersecurity",
+    "Cybersecurity Tools/Offensive Tools",
+    "imgs/Pasted image 20261117101715.png",
+    "imgs/Pasted image 20261114214256.png",
+    "Cloud and Cloud Security",
+    "Cybersecurity Tools/Frameworks/FAIR",
+    "Fundamental Concepts/Basic",
+    "Fundamental Concepts/Advanced",
+    "Cybersecurity Tools/Offensive Tools/Nmap",
+    "Cybersecurity Tools",
+    "Fundamental Concepts/Basic/Security Operations",
+    "Fundamental Concepts"
+  ]
+}

@@ -1,0 +1,360 @@
+{
+  "main": {
+    "id": "f889f1c1e946b4b6",
+    "type": "split",
+    "children": [
+      {
+        "id": "33028fd4047a3262",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b5024ab3832ea891",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Csharp/for.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "for"
+            }
+          },
+          {
+            "id": "8e383ff75af58603",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Guides/Sqlite/Set up Sqlite.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Set up Sqlite"
+            }
+          },
+          {
+            "id": "5ef0a4c55b3fd8f4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Guides/Sqlite/Set up Sqlite.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Set up Sqlite"
+            }
+          },
+          {
+            "id": "b0afac38a214fd61",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Frameworks/Entity Framework Core/EF Core Annotations (Mapping Attributes).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "EF Core Annotations (Mapping Attributes)"
+            }
+          },
+          {
+            "id": "b4ec30a2160dee62",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Packages to install.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Packages to install"
+            }
+          },
+          {
+            "id": "b90467c3602816bf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Frameworks/ASP.NET Core/ASP.NET Technologies.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ASP.NET Technologies"
+            }
+          },
+          {
+            "id": "23318b783ca4ff33",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Packages to install.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Packages to install"
+            }
+          },
+          {
+            "id": "d26ae5a72dc23d9d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Commands.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Commands"
+            }
+          },
+          {
+            "id": "ddbfe7c3c8f7cf29",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Good practices.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Good practices"
+            }
+          },
+          {
+            "id": "eeb0276f709646b6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Csharp/Data Structure/Arrays.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Arrays"
+            }
+          }
+        ],
+        "currentTab": 9
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6db121d2e8c2785e",
+    "type": "split",
+    "children": [
+      {
+        "id": "67865c689973d821",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "20252c8f4f6b3321",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "c3f7133f1aa6cd4d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "07494b25075d6817",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "e80d5286838ec3d7",
+    "type": "split",
+    "children": [
+      {
+        "id": "f65ce2eb84f1f2ed",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2ff3da7e61321c6a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Csharp/Boolean logic.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "9054dd3f5dc66995",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Csharp/Boolean logic.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "4e4692a6574654d4",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "468253ead41728f2",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "701c7ab8a857b70e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Csharp/Boolean logic.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "eeb0276f709646b6",
+  "lastOpenFiles": [
+    "Csharp/Console arguments (&& Main's).md",
+    "Good practices.md",
+    "Csharp.md",
+    "Commands.md",
+    "Frameworks/ASP.NET Core/CORS (for API).md",
+    "Csharp/TernaryOperator.md",
+    "Packages to install.md",
+    "Csharp/Data Structure/Tuples.md",
+    "Frameworks/ASP.NET Core/ASP.NET Technologies.md",
+    "Frameworks/ASP.NET Core/Configuration & Options Pattern.md",
+    "Frameworks/ASP.NET Core/Dependency Injection.md",
+    "Frameworks/ASP.NET Core/Host and Builder.md",
+    "Frameworks/ASP.NET Core/Logging.md",
+    "Frameworks/ASP.NET Core/Middleware Pipeline.md",
+    "Frameworks/ASP.NET Core/Minimal APIs vs. Controllers.md",
+    "Frameworks/ASP.NET Core/Paging, Sorting, and Filtering.md",
+    "Frameworks/ASP.NET Core/REST APIs.md",
+    "Frameworks/ASP.NET Core/Routing.md",
+    "Frameworks/ASP.NET Core/Servers and Web Servers.md",
+    "Frameworks/ASP.NET Core/SSR, CSR, SSG, ISR (and SEO).md",
+    "Frameworks/ASP.NET Core/WebAssembly.md",
+    "Frameworks/ASP.NET Core/What is ASP.NET.md",
+    "Csharp/foreach.md",
+    "Csharp/Csharp features/Solution.md",
+    "Csharp/Csharp features/MAIN METHOD Keywords (!).md",
+    "Csharp/Csharp features/Access modifiers (!).md",
+    "imgs/Pasted image 20261027162023.png",
+    "imgs/Pasted image 20261027164320.png",
+    "imgs/Pasted image 20261027162725.png",
+    "imgs/Pasted image 20261027160631.png",
+    "Pasted image 20261027160440.png",
+    "imgs/0_sreXOlRKqkFPHXSB.webp",
+    "imgs/Pasted image 20261023215246.png",
+    "imgs/Pasted image 20261023214603.png",
+    "imgs/Pasted image 20261023213946.png",
+    "imgs/Pasted image 20261023213746.png",
+    "Guides/Sqlite",
+    "Implement",
+    "Frameworks/ADO.NET (JDBC for Csharp)"
+  ]
+}

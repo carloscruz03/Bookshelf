@@ -1,0 +1,15 @@
+{
+	"nodes":[
+		{"id":"b0dcaaa82215a433","type":"text","text":"","x":-540,"y":-160,"width":840,"height":200},
+		{"id":"609091e4e90e2eb1","type":"text","text":"Queso","x":-500,"y":-100,"width":100,"height":80},
+		{"id":"ffc442fe7e6d54ac","type":"text","text":"Pollo","x":-340,"y":-100,"width":100,"height":80},
+		{"id":"f1f33d5206d2e991","type":"text","text":"Jamón","x":-180,"y":-100,"width":100,"height":80},
+		{"id":"2d20b7ffc5d52596","type":"text","text":"Aguacate","x":-20,"y":-100,"width":120,"height":80},
+		{"id":"d42bbb3ba8b71894","type":"text","text":"Cilantro","x":140,"y":-100,"width":120,"height":80},
+		{"id":"756e0695c8967f2c","type":"text","text":"Array tipo String de Lista de Compras","x":-400,"y":-320,"width":250,"height":79},
+		{"id":"ac6269e2d84809d7","x":-536,"y":-454,"width":250,"height":60,"type":"text","text":"Link [[Arrays]]"}
+	],
+	"edges":[
+		{"id":"716260137a755381","fromNode":"756e0695c8967f2c","fromSide":"bottom","toNode":"b0dcaaa82215a433","toSide":"top"}
+	]
+}

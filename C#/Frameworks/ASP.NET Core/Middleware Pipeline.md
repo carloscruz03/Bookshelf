@@ -1,0 +1,1 @@
+- Now that you understand DI and Configuration, learn how HTTP requests flow through the application. Understand how to write custom middleware, and the order of built-in middleware (e.g., Exception Handling -> Routing -> Authentication -> Authorization -> Endpoints).

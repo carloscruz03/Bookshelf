@@ -1,0 +1,1 @@
+- Understand the `Program.cs` file and the Generic Host. This is the entry point of every [ASP.NET](https://asp.net/) Core app. Learn how the application starts, configures services, and manages its lifetime.

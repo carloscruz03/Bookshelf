@@ -1,0 +1,501 @@
+{
+  "main": {
+    "id": "0b20d3866c7ccb1d",
+    "type": "split",
+    "children": [
+      {
+        "id": "b3c673a13e014be3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "15f3cae44d08a14e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CSS/What is CSS.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "What is CSS"
+            }
+          },
+          {
+            "id": "7fdfac58a0504637",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CSS/Properties.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Properties"
+            }
+          },
+          {
+            "id": "fdff759d86d24d8f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "JavaScript/Variables and Constants.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Variables and Constants"
+            }
+          },
+          {
+            "id": "24a69731691c5f81",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "JavaScript/What is JavaScript.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "What is JavaScript"
+            }
+          },
+          {
+            "id": "62d71a607eff58b5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "JavaScript/Variables and Constants.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Variables and Constants"
+            }
+          },
+          {
+            "id": "4880115ae66ef8a5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CSS/Properties.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Properties"
+            }
+          },
+          {
+            "id": "da96cb0dd953548c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CSS/@keyframes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "@keyframes"
+            }
+          },
+          {
+            "id": "5cfb3fefdb5327f4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Data Types.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Data Types"
+            }
+          },
+          {
+            "id": "4dea7287489c45d3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CSS/Properties.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Properties"
+            }
+          },
+          {
+            "id": "d9eff136a4695be8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "JavaScript/Functions.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Functions"
+            }
+          },
+          {
+            "id": "5c12c728b1062550",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "JavaScript/node.js.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "node.js"
+            }
+          },
+          {
+            "id": "e11869ee72180b34",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "JavaScript/React/Component.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Component"
+            }
+          },
+          {
+            "id": "5933f414d5bde8bc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "JavaScript/Functions.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Functions"
+            }
+          },
+          {
+            "id": "41104cefd6c9c977",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "JavaScript/Fetching from an API.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Fetching from an API"
+            }
+          },
+          {
+            "id": "ca59b21af1ca376c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "JavaScript/What is JavaScript.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "What is JavaScript"
+            }
+          },
+          {
+            "id": "cafa7e38872be199",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "JavaScript/Variables and data types.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Variables and data types"
+            }
+          },
+          {
+            "id": "2021c510a5404b08",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "JavaScript/Functions.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Functions"
+            }
+          },
+          {
+            "id": "73d9740116621eb2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "JavaScript/React/Component.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Component"
+            }
+          },
+          {
+            "id": "28c0f858b6b3f806",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "JavaScript/React/Hooks.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Hooks"
+            }
+          },
+          {
+            "id": "25a6916453436834",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "JavaScript/React/Proyect structure.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Proyect structure"
+            }
+          },
+          {
+            "id": "fee62a7af0f6b432",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "JavaScript/Variables and data types.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Variables and data types"
+            }
+          }
+        ],
+        "currentTab": 20
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "62bfd5d984921108",
+    "type": "split",
+    "children": [
+      {
+        "id": "cbb6cdec1827b6d3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7b3f8293b789805d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "71c41a287a9dd1af",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "92a718d9c230aac7",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "92714bb68f668f60",
+    "type": "split",
+    "children": [
+      {
+        "id": "d82a630475c163b4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "58b3a49f02a44330",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Data Types.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes de Data Types"
+            }
+          },
+          {
+            "id": "4a39fb1f0e4d417b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Data Types.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes de Data Types"
+            }
+          },
+          {
+            "id": "c1a91cd3e201d2de",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "6c0032734484a004",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "0808709f48e2f296",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Data Types.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema de Data Types"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "fee62a7af0f6b432",
+  "lastOpenFiles": [
+    "JavaScript/Data structures.md",
+    "JavaScript/Variables and data types.md",
+    "JavaScript/Async await.md",
+    "JavaScript/Advanced/Promises -- Callbacks.md",
+    "JavaScript/What is JavaScript.md",
+    "JavaScript/Advanced/Fetch.md",
+    "JavaScript/Advanced",
+    "JavaScript/Advanced/Functions.md",
+    "JavaScript/OOP/Objects.md",
+    "JavaScript/Node.js.md",
+    "Pasted image 20260707103006.png",
+    "Pasted image 20260707102912.png",
+    "Random Selector.md",
+    "JavaScript/OOP",
+    "JavaScript/React/State.md",
+    "JavaScript/React/Proyect structure.md",
+    "JavaScript/React/Hooks.md",
+    "JavaScript/React/Component.md",
+    "JavaScript/React/JSX.md",
+    "JavaScript/React/What is React.md",
+    "CSS/Properties.md",
+    "CSS/Guideline.md",
+    "CSS/em, hv, px and %.md",
+    "CSS/@keyframes.md",
+    "CSS/Pseudo classes.md",
+    "CSS/What is CSS.md",
+    "CSS/Pseudo Elements.md",
+    "JavaScript/React",
+    "JavaScript/Blocks",
+    "JavaScript",
+    "CSS"
+  ]
+}

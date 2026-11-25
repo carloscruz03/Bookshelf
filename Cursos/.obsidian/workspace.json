@@ -1,0 +1,216 @@
+{
+  "main": {
+    "id": "7939c5c68bc29dca",
+    "type": "split",
+    "children": [
+      {
+        "id": "68cc2b569399d8d0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5c491e8a96586242",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Introduction to Security Principles in Cloud Computing/Module 4/Useful tools  in the kit of a cloud analyst.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Useful tools  in the kit of a cloud analyst"
+            }
+          },
+          {
+            "id": "c479b8e6fbd7da18",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Introduction to Security Principles in Cloud Computing/Module 4/Cloud Shell Overview.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Cloud Shell Overview"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "08fa7d1bad1a3727",
+    "type": "split",
+    "children": [
+      {
+        "id": "af1635472008c470",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "62cec3a1276e7745",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "9e10627ec5b96008",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "890cd4f19aa511c3",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "b95c1b3037e65f0a",
+    "type": "split",
+    "children": [
+      {
+        "id": "11e6bc64045431e0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a051491f55940e55",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Introduction to Security Principles in Cloud Computing/Module 4/Useful tools  in the kit of a cloud analyst.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes de Useful tools  in the kit of a cloud analyst"
+            }
+          },
+          {
+            "id": "013b84f5179f2907",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Introduction to Security Principles in Cloud Computing/Module 4/Useful tools  in the kit of a cloud analyst.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes de Useful tools  in the kit of a cloud analyst"
+            }
+          },
+          {
+            "id": "3bc9c18fae759463",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "fd3b61641f6a5b1d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "975ab89e66fed7f2",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Introduction to Security Principles in Cloud Computing/Module 4/Useful tools  in the kit of a cloud analyst.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema de Useful tools  in the kit of a cloud analyst"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "c479b8e6fbd7da18",
+  "lastOpenFiles": [
+    "Introduction to Security Principles in Cloud Computing/Module 4/Useful tools  in the kit of a cloud analyst.md",
+    "Introduction to Security Principles in Cloud Computing/Module 4/Cloud Shell Overview.md",
+    "Introduction to Security Principles in Cloud Computing/Module 4/Library/Cloud Security stakeholders.pdf",
+    "Introduction to Security Principles in Cloud Computing/Module 4/Library/Cloud security analyst job titles.pdf",
+    "Introduction to Security Principles in Cloud Computing/Module 2/Supplementary Cybersecurity Fundamentals.md",
+    "Introduction to Security Principles in Cloud Computing/Module 2/Shared Model.md",
+    "Introduction to Security Principles in Cloud Computing/Module 2/Cloud Defense in Depth.md",
+    "Introduction to Security Principles in Cloud Computing/Module 2/Module 2 challenge.md",
+    "Introduction to Security Principles in Cloud Computing/Library/Introduction to artificial intelligence.pdf",
+    "Introduction to Security Principles in Cloud Computing/Library/Sin confirmar 345749.crdownload",
+    "Introduction to Security Principles in Cloud Computing/Library/Tools in Google Cloud.pdf",
+    "Introduction to Security Principles in Cloud Computing/Library/Sin confirmar 408648.crdownload"
+  ]
+}

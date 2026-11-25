@@ -1,0 +1,208 @@
+{
+  "main": {
+    "id": "1c0c651ed7909bad",
+    "type": "split",
+    "children": [
+      {
+        "id": "7f7a5cc07c108d8c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d81ed71d4ef10d96",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Catalog/Board.canvas",
+                "viewState": {
+                  "x": -146.57370810382747,
+                  "y": -408.74515637923196,
+                  "zoom": -1.4000000000000004
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Board"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "49a60552d66055e4",
+    "type": "split",
+    "children": [
+      {
+        "id": "19b34ac5e7047436",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "14833c76fad16f04",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "7780567dbfb6a6e5",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "7be3248aea19ddfa",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "d503d31ae400f9bc",
+    "type": "split",
+    "children": [
+      {
+        "id": "e71ae73539df64ab",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2b1ff40cfcdc060e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Commands.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "5d68882a24f2cf29",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Commands.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "887acc77fa637c36",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "dd1f9d10c06edbd2",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "efee50c2199d016d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Commands.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "d81ed71d4ef10d96",
+  "lastOpenFiles": [
+    "Catalog/Ideas.md",
+    "Catalog/Board.canvas",
+    "Machine learning/What is Machine learning.md",
+    "Machine learning/Training of Machine learning.md",
+    "Machine learning/Tokenization & Embedding.md",
+    "Machine learning/Machine learning training paradigms.md",
+    "Machine learning/Machine learning Model.md",
+    "Machine learning/Machine learning algorithms.md",
+    "Commands.md",
+    "System_Architecture",
+    "Design_Patters"
+  ]
+}

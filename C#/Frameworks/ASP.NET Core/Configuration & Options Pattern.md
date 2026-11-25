@@ -1,0 +1,1 @@
+- Learn how the app reads settings from `appsettings.json`, environment variables, and user secrets. Then, learn how to bind those settings to strongly-typed C# classes using the Options pattern (`IOptions<T>`).

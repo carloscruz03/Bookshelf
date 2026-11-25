@@ -1,0 +1,1 @@
+Language Interpreted Query allows the developer to write strongly typed queries

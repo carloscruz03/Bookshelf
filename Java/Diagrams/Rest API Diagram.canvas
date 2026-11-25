@@ -1,0 +1,22 @@
+{
+	"nodes":[
+		{"id":"1c64a44b798c8f15","type":"text","text":"Rest API","x":-400,"y":-300,"width":250,"height":60},
+		{"id":"adcbfce246a29d3f","type":"text","text":"","x":-400,"y":-200,"width":250,"height":180},
+		{"id":"1e34057a2c2087a2","type":"text","text":"Repository","x":-80,"y":-380,"width":250,"height":60},
+		{"id":"b208fc472df59d89","type":"text","text":"Service","x":-80,"y":-480,"width":250,"height":60},
+		{"id":"00b00ef2ca20cd38","type":"text","text":"Controller","x":-80,"y":-270,"width":250,"height":60},
+		{"id":"cc7c41edcea74ed4","type":"text","text":"Model","x":-80,"y":-170,"width":250,"height":60},
+		{"id":"d7830e41198b2302","type":"text","text":"","x":320,"y":-390,"width":250,"height":180}
+	],
+	"edges":[
+		{"id":"e2990ff730bcdd6c","fromNode":"1c64a44b798c8f15","fromSide":"bottom","toNode":"adcbfce246a29d3f","toSide":"top"},
+		{"id":"19a84a87f267cde7","fromNode":"1c64a44b798c8f15","fromSide":"right","toNode":"1e34057a2c2087a2","toSide":"left"},
+		{"id":"784a93b4647fd5f5","fromNode":"1c64a44b798c8f15","fromSide":"right","toNode":"b208fc472df59d89","toSide":"left"},
+		{"id":"0e9d1ef22b9e3feb","fromNode":"1c64a44b798c8f15","fromSide":"right","toNode":"00b00ef2ca20cd38","toSide":"left"},
+		{"id":"32912a3216938847","fromNode":"1c64a44b798c8f15","fromSide":"right","toNode":"cc7c41edcea74ed4","toSide":"left"},
+		{"id":"d973559cfb5a87b8","fromNode":"b208fc472df59d89","fromSide":"right","toNode":"d7830e41198b2302","toSide":"left"},
+		{"id":"a48757756eaaa2cb","fromNode":"1e34057a2c2087a2","fromSide":"right","toNode":"d7830e41198b2302","toSide":"left"},
+		{"id":"94edb8dcc414ef00","fromNode":"00b00ef2ca20cd38","fromSide":"right","toNode":"d7830e41198b2302","toSide":"left"},
+		{"id":"ba8e07f011829524","fromNode":"cc7c41edcea74ed4","fromSide":"right","toNode":"d7830e41198b2302","toSide":"left"}
+	]
+}

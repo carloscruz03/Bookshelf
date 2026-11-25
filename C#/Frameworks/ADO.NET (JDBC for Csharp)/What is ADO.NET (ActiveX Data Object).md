@@ -1,0 +1,1 @@
+When we want to work with data storage, we could use many methods like a file. But a database allows us to protect the information not leaving it in plaintext and gives a way to work with data 

@@ -1,0 +1,281 @@
+{
+  "main": {
+    "id": "4c192d87b48f21ea",
+    "type": "split",
+    "children": [
+      {
+        "id": "fb6b74f5e74e9d7a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5074788346fbb63c",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "8dfa3af3c19a32a6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Csharp or Java.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Csharp or Java"
+            }
+          },
+          {
+            "id": "0a0502738cf9cbc6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Modern Java.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Modern Java"
+            }
+          },
+          {
+            "id": "da377567d219fa4d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Java SE/Operators.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Operators"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "4d58c23968c734da",
+    "type": "split",
+    "children": [
+      {
+        "id": "b8d6d08d0e6894d2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a91d2b4551917316",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabeticalReverse",
+                "autoReveal": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "f4004c45d7984ff5",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "ef7f89971489abf1",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "4405ac0cd7b5663f",
+    "type": "split",
+    "children": [
+      {
+        "id": "6b80785dea57b9d9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0d6d07726250602c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Sin título.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes de Sin título"
+            }
+          },
+          {
+            "id": "aa76caa66a073968",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Sin título.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes de Sin título"
+            }
+          },
+          {
+            "id": "7a48c5bc8ed5b5d7",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "a51facba18fdd72f",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "86b50f6b6f5783ad",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Sin título.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema de Sin título"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "da377567d219fa4d",
+  "lastOpenFiles": [
+    "Java SE/Variables and Data Types (and wrapper classes).md",
+    "Spring/Dependencies and usages.md",
+    "Modern Java.md",
+    "Spring",
+    "Progress.md",
+    "Projects.md",
+    "Java SE/switch.md",
+    "Java SE/Loops.md",
+    "Java SE/for.md",
+    "Java SE/do-while.md",
+    "Java SE/Maven and Gradle.md",
+    "Java SE/Project configuration.md",
+    "Java SE/while.md",
+    "POO/OOP.md",
+    "POO/Interfaces.md",
+    "POO/Getters and Setters.md",
+    "POO/Threads & Multithreading.md",
+    "POO/Utils & Generics.md",
+    "How to/Aiven Connection.md",
+    "How to/Firestore Connection.md",
+    "How to/GraphQL API.md",
+    "How to/JDBC connection.md",
+    "How to/Report generator.md",
+    "How to/Mysql Connection.md",
+    "How to/REST API.md",
+    "Java SE/Conditionals.md",
+    "Java SE/for each.md",
+    "Sin título.canvas",
+    "Java Progress.canvas",
+    "Diagrams/Array Diagram Example.canvas",
+    "Diagrams/Rest API Diagram.canvas",
+    "DataBases/Index.base",
+    "POO/Bases",
+    "RoadmapJavaTodoCode2026.pdf",
+    "Diagrams",
+    "Sin título 1.canvas",
+    "DataBases",
+    "Java SE/Conditionals",
+    "imgs/Pasted image 20260722194448.png",
+    "imgs/Pasted image 20260630162134.png",
+    "imgs/Pasted image 20260524211546.png",
+    "imgs/Pasted image 20260524211227.png",
+    "imgs/Pasted image 20260524211022.png",
+    "imgs/Pasted image 20260524210807.png",
+    "imgs/Pasted image 20260524210722.png",
+    "imgs/Pasted image 20260524210403.png",
+    "imgs/Pasted image 20260524210044.png",
+    "imgs/Pasted image 20260523161039.png",
+    "DataBases/Loops",
+    "Advanced/Testing",
+    "Advanced"
+  ]
+}

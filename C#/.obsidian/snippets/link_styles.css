@@ -1,0 +1,5 @@
+body {
+  --link-color: #00ff00 !important;
+  --link-color-hover: #f1f5f2 !important;
+  text-decoration: none !important;
+}

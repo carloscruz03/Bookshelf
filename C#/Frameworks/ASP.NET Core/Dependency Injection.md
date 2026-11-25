@@ -1,0 +1,1 @@
+You must understand service lifetimes (Transient, Scoped, Singleton), how to register services in the container, and how to inject them into your classes.

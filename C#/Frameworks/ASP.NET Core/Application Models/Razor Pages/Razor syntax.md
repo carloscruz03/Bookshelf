@@ -1,0 +1,1 @@
+ASP.NET as previously mentioned is the base platform to create web pages based on the .NET plat. When we say "platform" we refer to the term that ASP.NET is a framework, a framework that groups a lot of technologies to create different web elements like APIs, Microservices, web applications, etc. . 
