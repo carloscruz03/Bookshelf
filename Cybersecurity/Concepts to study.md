@@ -38,7 +38,8 @@ Threat modeling
 PASTA
 PIA for privacy
 Study privacy
-
+ID.AM
+CIS 1
 # As I'm writing a different kind of format for my guide I should wrrite the core concpets and how to use it.. That is for what obsidan truly is for. Write down what it is and then how to use it. if you are adding some external information make it for follow up
 
 structure

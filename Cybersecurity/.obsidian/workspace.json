@@ -111,16 +111,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Fundamental Concepts/Basic/3. Controls.md",
+                "file": "Theory/Basic/1.1 CIA Triad.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "3. Controls"
+              "title": "1.1 CIA Triad"
+            }
+          },
+          {
+            "id": "6c6c71ed293917a7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Theory/Basic/1.1 CIA Triad.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "1.1 CIA Triad"
             }
           }
         ],
-        "currentTab": 7
+        "currentTab": 8
       }
     ],
     "direction": "vertical"
@@ -285,53 +299,53 @@
       "bases:Create new base": false
     }
   },
-  "active": "bf14e150524ec832",
+  "active": "6c6c71ed293917a7",
   "lastOpenFiles": [
-    "Fundamental Concepts/Basic/2.3 Risk assessment.md",
-    "Fundamental Concepts/Basic/2.2 Risks cost (ALE).md",
-    "Fundamental Concepts/Basic/2.1 Risk Matrix.md",
-    "Fundamental Concepts/Basic/2. Risks concepts.md",
-    "Fundamental Concepts/Basic/1. CyberSecurity (and CIA).md",
-    "Fundamental Concepts/Basic/3. Controls.md",
-    "Fundamental Concepts/Basic/4. Cyber Threats concepts.md",
-    "Fundamental Concepts/Basic/1.2 Layers of Cybersecurity.md",
-    "imgs/Pasted image 20261120153115.png",
+    "Cybersecurity Tools/Offensive Tools/Wireshark/Wireshark.md",
     "Concepts to study.md",
     "Applied Cryptography.md",
-    "Guidelines/Security Architecture.md",
-    "Guidelines/Secure Development Life Cycle.md",
-    "Guidelines/Saltzer and Schroeder principles.md",
-    "Guidelines/Zero Trust Architecture.md",
-    "Guidelines/Security Models.md",
+    "Theory/Basic/1.1 CIA Triad.md",
+    "Cybersecurity Tools/Offensive Tools/Wireshark",
+    "Theory/Basic/4. Cyber Threats concepts.md",
+    "Theory/Basic/3. Controls.md",
+    "Theory/Basic/2.3 Risk assessment.md",
+    "Theory/Basic/2.2 Risks cost (ALE).md",
+    "Theory/Basic/2.1 Risk Matrix.md",
+    "Theory/Basic/2. Risks concepts.md",
+    "Theory/Basic/1. CyberSecurity.md",
+    "Fundamental Concepts/Basic/1.1 CIA Triad.md",
+    "Theory/Advanced/Stenography.md",
+    "Theory/Advanced/How to connect to HTB network.md",
+    "Theory/Advanced/Read images and put malware on them (to target criminals).md",
+    "Theory/Advanced/EDR.md",
+    "Theory/Basic",
+    "Theory/Advanced",
+    "Theory",
+    "How to connect to HTB.md",
+    "Pasted image 20261127110421.png",
+    "Pasted image 20261127105145.png",
+    "Pasted image 20261127105116.png",
+    "Pasted image 20261127105057.png",
+    "Cloud Security Theory",
+    "Tutorials",
+    "Fundamental Concepts/Basic/3. Controls.md",
     "Guidelines/Cloud Security and Virtualization.md",
-    "Guidelines/Advanced Management of Incident Recovery.md",
-    "Guidelines/Security Evolution.md",
     "Guidelines/Incident Management.md",
-    "Recommendations.md",
-    "Fundamental Concepts/Basic/1.1 Types of Cybersecurity.md",
-    "Fundamental Concepts/Basic/1.1.1 Network Security.md",
+    "Guidelines/Saltzer and Schroeder principles.md",
+    "Guidelines/Secure Development Life Cycle.md",
+    "Guidelines/Advanced Management of Incident Recovery.md",
+    "Fundamental Concepts/Basic/1. CyberSecurity.md",
+    "Fundamental Concepts/Basic/2. Risks concepts.md",
+    "Fundamental Concepts/Basic/2.1 Risk Matrix.md",
+    "imgs/Pasted image 20261120153115.png",
     "imgs/Pasted image 20261120153456.png",
-    "Fundamental Concepts/Basic/1.3 Fields of Cybersecurity (Jobs).md",
-    "Fundamental Concepts/Basic/1.1.3 Cloud Security.md",
-    "Fundamental Concepts/Basic/1.1.2 Information Security.md",
     "imgs/Pasted image 20261015120814.png",
     "imgs/Pasted image 20261015120749.png",
     "imgs/Hyperproof_What-is-cyber-risk_blog_How-to-perform-a-cybersecurity-risk-assessment-1024x732.webp",
     "imgs/container-what-is-container-1110x961.avif",
-    "Risk Matrix.webp",
-    "the-enterprise-defense-model-9-core-types-of-cybersecurity.webp",
-    "Untitled 1.md",
     "Fundamental Concepts/Basic/Types of Cybersecurity",
     "Cybersecurity Tools/Offensive Tools",
-    "imgs/Pasted image 20261117101715.png",
-    "imgs/Pasted image 20261114214256.png",
     "Cloud and Cloud Security",
-    "Cybersecurity Tools/Frameworks/FAIR",
-    "Fundamental Concepts/Basic",
-    "Fundamental Concepts/Advanced",
-    "Cybersecurity Tools/Offensive Tools/Nmap",
-    "Cybersecurity Tools",
-    "Fundamental Concepts/Basic/Security Operations",
-    "Fundamental Concepts"
+    "Cybersecurity Tools/Frameworks/FAIR"
   ]
 }
