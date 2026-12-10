@@ -42,5 +42,5 @@ A "secure system" stops being secure if nobody maintains it. Four actions always
 10. NIST SP 800-61 Rev. 3 has organized the response to incidents with six functionalities.
 11. Before we prepare (Governance, identify and protect), meanwhile we response (detect, respond and recover) and after we get better (upgrade).
 12. Auditors can't hide anything.
-13. CISA auditory certification.
-14. 
+13. CISA auditory certification
+m

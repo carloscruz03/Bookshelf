@@ -139,12 +139,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Csharp/Data Structure/Arrays.md",
+                "file": "Csharp/for.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Arrays"
+              "title": "for"
             }
           }
         ],
@@ -317,6 +317,7 @@
   },
   "active": "eeb0276f709646b6",
   "lastOpenFiles": [
+    "Csharp/Data Structure/Arrays.md",
     "Csharp/Console arguments (&& Main's).md",
     "Good practices.md",
     "Csharp.md",
@@ -342,7 +343,6 @@
     "Csharp/foreach.md",
     "Csharp/Csharp features/Solution.md",
     "Csharp/Csharp features/MAIN METHOD Keywords (!).md",
-    "Csharp/Csharp features/Access modifiers (!).md",
     "imgs/Pasted image 20261027162023.png",
     "imgs/Pasted image 20261027164320.png",
     "imgs/Pasted image 20261027162725.png",

@@ -125,16 +125,72 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Theory/Basic/1.1 CIA Triad.md",
+                "file": "Recommendations.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "1.1 CIA Triad"
+              "title": "Recommendations"
+            }
+          },
+          {
+            "id": "067278fab5eda2f1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Theory/Basic/1. CyberSecurity.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "1. CyberSecurity"
+            }
+          },
+          {
+            "id": "0d364cbd11fb3f2f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Theory/Basic/5. Digital asset protection.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "5. Digital asset protection"
+            }
+          },
+          {
+            "id": "3e9f3d9fca68de93",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Theory/Basic/1. CyberSecurity.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "1. CyberSecurity"
+            }
+          },
+          {
+            "id": "75fd024d6089a6fd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Techniques/Linux Scalation Techniques.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Linux Scalation Techniques"
             }
           }
         ],
-        "currentTab": 8
+        "currentTab": 12
       }
     ],
     "direction": "vertical"
@@ -299,20 +355,41 @@
       "bases:Create new base": false
     }
   },
-  "active": "6c6c71ed293917a7",
+  "active": "75fd024d6089a6fd",
   "lastOpenFiles": [
-    "Cybersecurity Tools/Offensive Tools/Wireshark/Wireshark.md",
     "Concepts to study.md",
-    "Applied Cryptography.md",
-    "Theory/Basic/1.1 CIA Triad.md",
-    "Cybersecurity Tools/Offensive Tools/Wireshark",
+    "Ethics Code.md",
+    "Recommendations.md",
+    "Techniques/Applied Cryptography.md",
+    "Info.md",
+    "Techniques/Linux Scalation Techniques.md",
+    "Techniques",
+    "imgs/Pasted image 20261114214256.png",
+    "imgs/Pasted image 20261114175517.png",
+    "Theory/Basic/5. Digital asset protection.md",
+    "Theory/Basic/1. CyberSecurity.md",
     "Theory/Basic/4. Cyber Threats concepts.md",
+    "Cybersecurity Tools/Offensive Tools/Nmap/Nmap Commands.md",
+    "imgs/Pasted image 20261204213506.jpg",
+    "sec.pdf",
+    "imgs/Pasted image 20261204211201.png",
+    "Theory/Basic/2. Risks concepts.md",
+    "Theory/Basic/1.1 CIA Triad.md",
+    "Tutorials/How to connect to HTB.md",
+    "imgs/Pasted image 20261127105057.png",
+    "imgs/Pasted image 20261127105116.png",
+    "imgs/Pasted image 20261118042305.png",
+    "imgs/Pasted image 20261118042617.png",
+    "imgs/Pasted image 20261118042810.png",
+    "imgs/Pasted image 20261120153456.png",
+    "Theory/Basic/2.1 Risk Matrix.md",
+    "Theory/Basic/2.2 Risks cost (ALE).md",
+    "Cybersecurity Tools/Offensive Tools/Wireshark/Techniques/Verify network connectivity between Kali Linux and Metasploitable2.md",
+    "Cybersecurity Tools/Offensive Tools/Wireshark/Techniques",
+    "Cybersecurity Tools/Offensive Tools/Wireshark/Wireshark.md",
+    "Cybersecurity Tools/Offensive Tools/Wireshark",
     "Theory/Basic/3. Controls.md",
     "Theory/Basic/2.3 Risk assessment.md",
-    "Theory/Basic/2.2 Risks cost (ALE).md",
-    "Theory/Basic/2.1 Risk Matrix.md",
-    "Theory/Basic/2. Risks concepts.md",
-    "Theory/Basic/1. CyberSecurity.md",
     "Fundamental Concepts/Basic/1.1 CIA Triad.md",
     "Theory/Advanced/Stenography.md",
     "Theory/Advanced/How to connect to HTB network.md",
@@ -321,31 +398,9 @@
     "Theory/Basic",
     "Theory/Advanced",
     "Theory",
-    "How to connect to HTB.md",
-    "Pasted image 20261127110421.png",
-    "Pasted image 20261127105145.png",
-    "Pasted image 20261127105116.png",
-    "Pasted image 20261127105057.png",
     "Cloud Security Theory",
     "Tutorials",
     "Fundamental Concepts/Basic/3. Controls.md",
-    "Guidelines/Cloud Security and Virtualization.md",
-    "Guidelines/Incident Management.md",
-    "Guidelines/Saltzer and Schroeder principles.md",
-    "Guidelines/Secure Development Life Cycle.md",
-    "Guidelines/Advanced Management of Incident Recovery.md",
-    "Fundamental Concepts/Basic/1. CyberSecurity.md",
-    "Fundamental Concepts/Basic/2. Risks concepts.md",
-    "Fundamental Concepts/Basic/2.1 Risk Matrix.md",
-    "imgs/Pasted image 20261120153115.png",
-    "imgs/Pasted image 20261120153456.png",
-    "imgs/Pasted image 20261015120814.png",
-    "imgs/Pasted image 20261015120749.png",
-    "imgs/Hyperproof_What-is-cyber-risk_blog_How-to-perform-a-cybersecurity-risk-assessment-1024x732.webp",
-    "imgs/container-what-is-container-1110x961.avif",
-    "Fundamental Concepts/Basic/Types of Cybersecurity",
-    "Cybersecurity Tools/Offensive Tools",
-    "Cloud and Cloud Security",
-    "Cybersecurity Tools/Frameworks/FAIR"
+    "Fundamental Concepts/Basic/Types of Cybersecurity"
   ]
 }

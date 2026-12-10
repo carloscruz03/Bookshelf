@@ -11,17 +11,10 @@
             "id": "d81ed71d4ef10d96",
             "type": "leaf",
             "state": {
-              "type": "canvas",
-              "state": {
-                "file": "Catalog/Board.canvas",
-                "viewState": {
-                  "x": -23.508580835052697,
-                  "y": 51.482608359543235,
-                  "zoom": -0.7333333333333338
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "Board"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -86,8 +79,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "d503d31ae400f9bc",
@@ -194,16 +186,52 @@
   },
   "active": "d81ed71d4ef10d96",
   "lastOpenFiles": [
-    "Catalog/Ideas.md",
-    "Catalog/Board.canvas",
-    "Machine learning/What is Machine learning.md",
-    "Machine learning/Training of Machine learning.md",
-    "Machine learning/Tokenization & Embedding.md",
-    "Machine learning/Machine learning training paradigms.md",
-    "Machine learning/Machine learning Model.md",
-    "Machine learning/Machine learning algorithms.md",
-    "Commands.md",
-    "System_Architecture",
-    "Design_Patters"
+    "Scrum.md",
+    "Database/Commands.md",
+    "Metodologies/Scrum.md",
+    "Database/Machine learning/Math/Estadística/Data Analytics & Big Data.md",
+    "Database/Machine learning/Math/Estadística/Guías",
+    "Database/Machine learning/Math/Estadística/Glossary.md",
+    "Database/Machine learning/Math/Estadística",
+    "Database/Machine learning/imgs/Pasted image 20260918084840.jpg",
+    "Database/Machine learning/imgs/Pasted image 20260917181925.png",
+    "Database/Machine learning/imgs/Pasted image 20260918084716.png",
+    "Database/Machine learning/imgs/machine-learning_6.jpg.webp",
+    "Database/Machine learning/imgs/0_r6_84h3KS24j-FT2.webp",
+    "Database/Machine learning/imgs/Pasted image 20260918084736.png",
+    "Database/Machine learning/Math",
+    "Database/Machine learning/imgs",
+    "Database/Machine learning/Machine learning algorithms.md",
+    "Database/Machine learning/Training of Machine learning.md",
+    "Database/Machine learning/How Does Machine Learning works.md",
+    "Database/Machine learning/Tokenization & Embedding.md",
+    "Database/Machine learning/Machine learning Model.md",
+    "Database/Machine learning/Machine learning training paradigms.md",
+    "Database/Machine learning/Index.md",
+    "Database/Machine learning/What is Machine learning.md",
+    "Database/Machine learning",
+    "Database/Docker/Use Docker/Orchestration/Docker Network.md",
+    "Database/Docker/Use Docker/Orchestration/Kubernetes.md",
+    "Database/Docker/Use Docker/Orchestration/Docker Compose.md",
+    "Database/Docker/Use Docker/Orchestration",
+    "Database/Docker/Use Docker/Docker Container.md",
+    "Database/Docker/Use Docker/Docker image.md",
+    "Database/Docker/Use Docker/Docker File.md",
+    "Database/Docker/Use Docker/How to use Docker.md",
+    "Database/Docker/imgs/Pasted image 20260825103123.png",
+    "Database/Docker/imgs/{54C7EF28-1FF7-4BA9-BDBA-BE75F4101324}.png",
+    "Database/Docker/imgs/docker-architecture.webp",
+    "Database/Docker/imgs/{85827AC2-781E-4ACB-80E5-D53BA5F6DE0A}.png",
+    "Database/Docker/Setup/How to install Docker for Linux.md",
+    "Database/Docker/Setup/How to install Docker for Windows.md",
+    "Database/Docker/Use Docker",
+    "Database/Docker/Setup",
+    "Database/Docker/What is Docker.md",
+    "Database/Docker/imgs",
+    "Database/Docker/Best practices.md",
+    "Database/Docker/Docker File Instructions Table.md",
+    "Database/Docker",
+    "Docker/Use Docker/How to use Docker.md",
+    "Catalog/Board.canvas"
   ]
 }
