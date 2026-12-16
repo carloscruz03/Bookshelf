@@ -181,16 +181,86 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Techniques/Linux Scalation Techniques.md",
+                "file": "Recommendations.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Linux Scalation Techniques"
+              "title": "Recommendations"
+            }
+          },
+          {
+            "id": "6032c00518174332",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Techniques/Hack tips.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Hack tips"
+            }
+          },
+          {
+            "id": "118e5869cfc475d5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Cybersecurity Tools/Framework types.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Framework types"
+            }
+          },
+          {
+            "id": "4683ff32035708d8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "General Reference.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "General Reference"
+            }
+          },
+          {
+            "id": "23f154298f512e81",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Theory/Basic/1. CyberSecurity.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "1. CyberSecurity"
+            }
+          },
+          {
+            "id": "ee9c0e16aa4a59e3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Theory/Basic/3. Controls.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "3. Controls"
             }
           }
         ],
-        "currentTab": 12
+        "currentTab": 17
       }
     ],
     "direction": "vertical"
@@ -355,19 +425,31 @@
       "bases:Create new base": false
     }
   },
-  "active": "75fd024d6089a6fd",
+  "active": "ee9c0e16aa4a59e3",
   "lastOpenFiles": [
-    "Concepts to study.md",
+    "General Reference.md",
+    "Theory/Basic/1.2 Lines of Defense.md",
     "Ethics Code.md",
+    "Theory/Basic/2.4 Risks factors.md",
+    "Theory/Basic/1. CyberSecurity.md",
+    "Theory/Basic/5. Digital asset protection.md",
+    "Cybersecurity Tools/Frameworks/ISO 27005",
+    "Cybersecurity Tools/Framework types.md",
+    "Techniques/Hack tips.md",
     "Recommendations.md",
+    "Guidelines/Security Architecture.md",
+    "Guidelines/Secure Development Life Cycle.md",
+    "Guidelines/Saltzer and Schroeder principles.md",
+    "Guidelines/Incident Management.md",
+    "Guidelines/Cloud Security and Virtualization.md",
+    "Guidelines/Advanced Management of Incident Recovery.md",
     "Techniques/Applied Cryptography.md",
-    "Info.md",
     "Techniques/Linux Scalation Techniques.md",
+    "Info.md",
+    "Concepts to study.md",
     "Techniques",
     "imgs/Pasted image 20261114214256.png",
     "imgs/Pasted image 20261114175517.png",
-    "Theory/Basic/5. Digital asset protection.md",
-    "Theory/Basic/1. CyberSecurity.md",
     "Theory/Basic/4. Cyber Threats concepts.md",
     "Cybersecurity Tools/Offensive Tools/Nmap/Nmap Commands.md",
     "imgs/Pasted image 20261204213506.jpg",
@@ -384,23 +466,12 @@
     "imgs/Pasted image 20261120153456.png",
     "Theory/Basic/2.1 Risk Matrix.md",
     "Theory/Basic/2.2 Risks cost (ALE).md",
-    "Cybersecurity Tools/Offensive Tools/Wireshark/Techniques/Verify network connectivity between Kali Linux and Metasploitable2.md",
     "Cybersecurity Tools/Offensive Tools/Wireshark/Techniques",
-    "Cybersecurity Tools/Offensive Tools/Wireshark/Wireshark.md",
     "Cybersecurity Tools/Offensive Tools/Wireshark",
-    "Theory/Basic/3. Controls.md",
-    "Theory/Basic/2.3 Risk assessment.md",
-    "Fundamental Concepts/Basic/1.1 CIA Triad.md",
-    "Theory/Advanced/Stenography.md",
-    "Theory/Advanced/How to connect to HTB network.md",
-    "Theory/Advanced/Read images and put malware on them (to target criminals).md",
-    "Theory/Advanced/EDR.md",
     "Theory/Basic",
     "Theory/Advanced",
     "Theory",
     "Cloud Security Theory",
-    "Tutorials",
-    "Fundamental Concepts/Basic/3. Controls.md",
-    "Fundamental Concepts/Basic/Types of Cybersecurity"
+    "Tutorials"
   ]
 }

@@ -139,12 +139,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Csharp/for.md",
+                "file": "Commands cheatsheet.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "for"
+              "title": "Commands cheatsheet"
             }
           }
         ],
@@ -317,11 +317,12 @@
   },
   "active": "eeb0276f709646b6",
   "lastOpenFiles": [
+    "Csharp/for.md",
     "Csharp/Data Structure/Arrays.md",
     "Csharp/Console arguments (&& Main's).md",
     "Good practices.md",
     "Csharp.md",
-    "Commands.md",
+    "Commands cheatsheet.md",
     "Frameworks/ASP.NET Core/CORS (for API).md",
     "Csharp/TernaryOperator.md",
     "Packages to install.md",
@@ -342,7 +343,6 @@
     "Frameworks/ASP.NET Core/What is ASP.NET.md",
     "Csharp/foreach.md",
     "Csharp/Csharp features/Solution.md",
-    "Csharp/Csharp features/MAIN METHOD Keywords (!).md",
     "imgs/Pasted image 20261027162023.png",
     "imgs/Pasted image 20261027164320.png",
     "imgs/Pasted image 20261027162725.png",
