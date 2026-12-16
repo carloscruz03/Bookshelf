@@ -10,8 +10,6 @@ dotnet new list
 dotnet build
 ```
 
-
-
 <hr>
 <h3>Quick reference</h3>
 <h4>Create a console application</h4>
