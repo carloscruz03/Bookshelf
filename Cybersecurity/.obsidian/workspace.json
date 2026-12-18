@@ -8,259 +8,35 @@
         "type": "tabs",
         "children": [
           {
-            "id": "f845396b566f9631",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Theory/Incident Management.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Incident Management"
-            }
-          },
-          {
-            "id": "1f3667924e44a37b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Core Theory/CyberSecurity.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "CyberSecurity"
-            }
-          },
-          {
             "id": "f3e655ffa7540e29",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Cybersecurity Tools/Nmap/Nmap Commands.md",
+                "file": "Concepts to study.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Nmap Commands"
+              "title": "Concepts to study"
             }
           },
           {
-            "id": "5d92cf936f8ce1e6",
+            "id": "1b4b5a091e046b54",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Fundamental Concepts/Basic/2.1 Risk Matrix.md",
+                "file": "Concepts to study.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2.1 Risk Matrix"
-            }
-          },
-          {
-            "id": "34903dabb3431b97",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Guidelines/Security Architecture.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Security Architecture"
-            }
-          },
-          {
-            "id": "b3e14f546efc4210",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Guidelines/Security Models.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Security Models"
-            }
-          },
-          {
-            "id": "adb973b588eaf6f4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Guidelines/Cloud Security and Virtualization.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Cloud Security and Virtualization"
-            }
-          },
-          {
-            "id": "bf14e150524ec832",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Theory/Basic/1.1 CIA Triad.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "1.1 CIA Triad"
-            }
-          },
-          {
-            "id": "6c6c71ed293917a7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Recommendations.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Recommendations"
-            }
-          },
-          {
-            "id": "067278fab5eda2f1",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Theory/Basic/1. CyberSecurity.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "1. CyberSecurity"
-            }
-          },
-          {
-            "id": "0d364cbd11fb3f2f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Theory/Basic/5. Digital asset protection.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "5. Digital asset protection"
-            }
-          },
-          {
-            "id": "3e9f3d9fca68de93",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Theory/Basic/1. CyberSecurity.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "1. CyberSecurity"
-            }
-          },
-          {
-            "id": "75fd024d6089a6fd",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Recommendations.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Recommendations"
-            }
-          },
-          {
-            "id": "6032c00518174332",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Techniques/Hack tips.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Hack tips"
-            }
-          },
-          {
-            "id": "118e5869cfc475d5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Cybersecurity Tools/Framework types.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Framework types"
-            }
-          },
-          {
-            "id": "4683ff32035708d8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "General Reference.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "General Reference"
-            }
-          },
-          {
-            "id": "23f154298f512e81",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Theory/Basic/1. CyberSecurity.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "1. CyberSecurity"
-            }
-          },
-          {
-            "id": "ee9c0e16aa4a59e3",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Theory/Basic/3. Controls.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "3. Controls"
+              "title": "Concepts to study"
             }
           }
         ],
-        "currentTab": 17
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -425,53 +201,52 @@
       "bases:Create new base": false
     }
   },
-  "active": "ee9c0e16aa4a59e3",
+  "active": "1b4b5a091e046b54",
   "lastOpenFiles": [
-    "General Reference.md",
-    "Theory/Basic/1.2 Lines of Defense.md",
     "Ethics Code.md",
-    "Theory/Basic/2.4 Risks factors.md",
-    "Theory/Basic/1. CyberSecurity.md",
-    "Theory/Basic/5. Digital asset protection.md",
-    "Cybersecurity Tools/Frameworks/ISO 27005",
-    "Cybersecurity Tools/Framework types.md",
-    "Techniques/Hack tips.md",
-    "Recommendations.md",
-    "Guidelines/Security Architecture.md",
-    "Guidelines/Secure Development Life Cycle.md",
-    "Guidelines/Saltzer and Schroeder principles.md",
-    "Guidelines/Incident Management.md",
-    "Guidelines/Cloud Security and Virtualization.md",
-    "Guidelines/Advanced Management of Incident Recovery.md",
-    "Techniques/Applied Cryptography.md",
-    "Techniques/Linux Scalation Techniques.md",
+    "Expert-Ciberseguridad-Certiplus.pdf",
+    "General Reference.md",
     "Info.md",
+    "Recommendations.md",
+    "Cybersecurity Tools/Frameworks/Risk Management/NIST CSF 2.0/NIST.CSWP.29.pdf",
+    "Authentication protocols.md",
     "Concepts to study.md",
+    "Theory/Basic/4. Cyber Threats concepts.md",
+    "Theory/Basic/3. Controls.md",
+    "Theory/Basic/2.4 Risks factors.md",
+    "Theory/Basic/2.3 Risk assessment.md",
+    "Theory/Basic/2.2 Risks cost (ALE).md",
+    "Theory/Basic/2.1 Risk Matrix.md",
+    "Theory/Basic/2. Risks concepts.md",
+    "Theory/Basic/1.2 Lines of Defense.md",
+    "Theory/Basic/1.1 CIA Triad.md",
+    "Theory/Basic/1. CyberSecurity.md",
+    "Guidelines/Applied Cryptography.md",
+    "Techniques/Linux Scalation Techniques.md",
+    "Techniques/Hack tips.md",
+    "Cybersecurity Tools/Offensive Tools/Nmap/Nmap Commands.md",
+    "Cybersecurity Tools/Framework types.md",
+    "Cybersecurity Tools/Offensive Tools/Wireshark/Wireshark.md",
+    "Cybersecurity Tools/Frameworks/Incident Response",
+    "Cybersecurity Tools/Frameworks/Risk Management/ISO 27002",
+    "Cybersecurity Tools/Frameworks/Control",
+    "Cybersecurity Tools/Frameworks/Compliance",
+    "Cybersecurity Tools/Frameworks/Risk Management",
+    "Guidelines/Security Architecture.md",
+    "Guidelines/Security Models.md",
+    "Guidelines/Cloud Security and Virtualization.md",
+    "Cybersecurity Tools/Frameworks/Risk Management/ISO 27005",
     "Techniques",
     "imgs/Pasted image 20261114214256.png",
     "imgs/Pasted image 20261114175517.png",
-    "Theory/Basic/4. Cyber Threats concepts.md",
-    "Cybersecurity Tools/Offensive Tools/Nmap/Nmap Commands.md",
     "imgs/Pasted image 20261204213506.jpg",
     "sec.pdf",
     "imgs/Pasted image 20261204211201.png",
-    "Theory/Basic/2. Risks concepts.md",
-    "Theory/Basic/1.1 CIA Triad.md",
-    "Tutorials/How to connect to HTB.md",
     "imgs/Pasted image 20261127105057.png",
     "imgs/Pasted image 20261127105116.png",
     "imgs/Pasted image 20261118042305.png",
     "imgs/Pasted image 20261118042617.png",
     "imgs/Pasted image 20261118042810.png",
-    "imgs/Pasted image 20261120153456.png",
-    "Theory/Basic/2.1 Risk Matrix.md",
-    "Theory/Basic/2.2 Risks cost (ALE).md",
-    "Cybersecurity Tools/Offensive Tools/Wireshark/Techniques",
-    "Cybersecurity Tools/Offensive Tools/Wireshark",
-    "Theory/Basic",
-    "Theory/Advanced",
-    "Theory",
-    "Cloud Security Theory",
-    "Tutorials"
+    "imgs/Pasted image 20261120153456.png"
   ]
 }

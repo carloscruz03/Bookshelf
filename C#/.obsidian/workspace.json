@@ -125,30 +125,100 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Good practices.md",
+                "file": "Theory/Basic/Basic elements/Boolean logic.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Good practices"
+              "title": "Boolean logic"
             }
           },
           {
-            "id": "eeb0276f709646b6",
+            "id": "fb75c50ccc571d58",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Commands cheatsheet.md",
+                "file": "Theory/Intermediate/POO/Structs (!).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Commands cheatsheet"
+              "title": "Structs (!)"
+            }
+          },
+          {
+            "id": "ab8b7cca551cf8fa",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Theory/Intermediate/POO/Records (!).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Records (!)"
+            }
+          },
+          {
+            "id": "7903f9b740eefc1e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Theory/Intermediate/Exception handling structures/Try-catch.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Try-catch"
+            }
+          },
+          {
+            "id": "74e7113110e3da61",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Theory/Basic/Repetitive structures/Jump Statements.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Jump Statements"
+            }
+          },
+          {
+            "id": "c65a537c5c377540",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Toolbox/Useful classes/HttpClient.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "HttpClient"
+            }
+          },
+          {
+            "id": "2c76c5b45ee418b6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Theory/Intermediate/POO/Interfaces (T).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Interfaces (T)"
             }
           }
         ],
-        "currentTab": 9
+        "currentTab": 14
       }
     ],
     "direction": "vertical"
@@ -315,34 +385,46 @@
       "bases:Create new base": false
     }
   },
-  "active": "eeb0276f709646b6",
+  "active": "2c76c5b45ee418b6",
   "lastOpenFiles": [
-    "Csharp.md",
-    "Packages to install.md",
-    "Index.md",
-    "Commands cheatsheet.md",
-    "Csharp/for.md",
-    "Csharp/Data Structure/Arrays.md",
-    "Csharp/Console arguments (&& Main's).md",
+    "Theory/Intermediate/POO/Bases/Encapsulation (!).md",
+    "Theory/Intermediate/POO/Bases/Polymorphism (!).md",
+    "Theory/Intermediate/POO/Bases/Inheritence.md",
+    "Theory/Intermediate/POO/Bases/Abstraction (T).md",
+    "Theory/Basic/Repetitive structures/Jump Statements.md",
+    "Theory/Basic/Basic elements/Strings (and Char).md",
+    "Toolbox/Useful classes/Task.md",
+    "Toolbox/Useful classes/HttpClient.md",
+    "Pasted image 20261217114140.png",
+    "Pasted image 20261217114124.png",
+    "Theory/Advanced/Garbage Collector (!).md",
+    "Theory/Advanced/Extension Methods (!).md",
+    "Theory/Intermediate/Exception handling structures/Errors and Exceptions (!).md",
+    "Theory/Advanced/Unsafe (!).md",
+    "Theory/Advanced/Delegates (!).md",
+    "Theory/Basic/Basic elements/Operators.md",
+    "Theory/Intermediate/POO/Bases/What is OOP (!).md",
+    "Toolbox/Commands cheatsheet.md",
+    "To study.md",
+    "README.md",
+    "Toolbox/Packages to install.md",
     "Good practices.md",
-    "Frameworks/ASP.NET Core/CORS (for API).md",
-    "Csharp/TernaryOperator.md",
-    "Csharp/Data Structure/Tuples.md",
-    "Frameworks/ASP.NET Core/ASP.NET Technologies.md",
-    "Frameworks/ASP.NET Core/Configuration & Options Pattern.md",
-    "Frameworks/ASP.NET Core/Dependency Injection.md",
-    "Frameworks/ASP.NET Core/Host and Builder.md",
-    "Frameworks/ASP.NET Core/Logging.md",
-    "Frameworks/ASP.NET Core/Middleware Pipeline.md",
-    "Frameworks/ASP.NET Core/Minimal APIs vs. Controllers.md",
-    "Frameworks/ASP.NET Core/Paging, Sorting, and Filtering.md",
-    "Frameworks/ASP.NET Core/REST APIs.md",
-    "Frameworks/ASP.NET Core/Routing.md",
-    "Frameworks/ASP.NET Core/Servers and Web Servers.md",
-    "Frameworks/ASP.NET Core/SSR, CSR, SSG, ISR (and SEO).md",
-    "Frameworks/ASP.NET Core/WebAssembly.md",
-    "Frameworks/ASP.NET Core/What is ASP.NET.md",
-    "Csharp/foreach.md",
+    "Toolbox/Useful classes/Math.md",
+    "Theory/Basic/Basic elements",
+    "Theory/Intermediate/Exception handling structures/Throw.md",
+    "Theory/Intermediate/Exception handling structures/Try-catch.md",
+    "Theory/Intermediate/POO/Records (!).md",
+    "Theory/Intermediate/POO/Structs (!).md",
+    "Theory/Basic/Basic elements/Boolean logic.md",
+    "Theory/Intermediate/Exception handling structures",
+    "Toolbox/Useful classes",
+    "Toolbox",
+    "Theory/Basic/Repetitive structures",
+    "Theory/Basic/Control flow structures",
+    "Theory/Intermediate",
+    "Frameworks/ASP.NET Core/Guide/WebAssembly",
+    "Frameworks/ASP.NET Core/Guide",
+    "C# features",
     "imgs/Pasted image 20261027162023.png",
     "imgs/Pasted image 20261027164320.png",
     "imgs/Pasted image 20261027162725.png",
@@ -350,11 +432,6 @@
     "Pasted image 20261027160440.png",
     "imgs/0_sreXOlRKqkFPHXSB.webp",
     "imgs/Pasted image 20261023215246.png",
-    "imgs/Pasted image 20261023214603.png",
-    "imgs/Pasted image 20261023213946.png",
-    "imgs/Pasted image 20261023213746.png",
-    "Guides/Sqlite",
-    "Implement",
-    "Frameworks/ADO.NET (JDBC for Csharp)"
+    "imgs/Pasted image 20261023214603.png"
   ]
 }

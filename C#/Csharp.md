@@ -1,7 +1,4 @@
-#C
-
-![[Pasted image 20261027160631.png]]
-
+<img src="imgs/Pasted image 20261027160631.png">
 C# es un lenguaje de programación creado por Microsoft en el año 2000 como parte de su plataforma .NET un Framework diseñado para desarrollar sistemas para el ecosistema de Microsoft. Se creó originalmente para competir con Java y se llamaba J++. Este lenguaje es de la familia C y es orientado a objetos.
 
 **C# está diseñado para la plataforma .NET de Microsoft** pero puede permitir escribir programas para otras plataformas como **Unix, Android, iOS, Windows Phone, Mac OS y GNU/Linux**.
@@ -21,41 +18,3 @@ Sistemas de tipos unificados: C# es un lenguaje fuertemente “tipado” dado q
 Versionado: El framework dispone de actualizaciones y mejora continua, permitiendo crear versiones evitando que se produzcan errores complicados de detectar.
 
 Compatibilidad: C# trata de mantener una sintaxis muy parecida a la de C, C++, Java y otros lenguajes. Ello facilita la migración y el trabajo de los desarrolladores que están familiarizados con otros lenguajes.
-
-using System;
-
-  
-
-namespace ConsoleCreatures
-
-{
-
-  class Program
-
-  {
-
-    public static void Main()
-
-    {
-
-      //In this program I will create a console creature for course purpose.
-
-      Console.WriteLine(" .-. ");
-
-      Console.WriteLine("(o o)");
-
-      Console.WriteLine("| O |");
-
-      Console.WriteLine("|   |");
-
-      Console.WriteLine("'~~~'");
-
-  
-
-      Console.WriteLine("Alberto");
-
-     }
-
-  }
-
-}

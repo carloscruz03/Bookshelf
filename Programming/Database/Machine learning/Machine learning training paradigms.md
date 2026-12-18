@@ -1,1 +1,0 @@
-Machine learning as referred before is the concept of a computer program that learns 

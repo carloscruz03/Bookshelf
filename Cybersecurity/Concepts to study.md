@@ -40,6 +40,30 @@ PIA for privacy
 Study privacy
 ID.AM
 CIS 1
+HSM module
+CSP fra,e amcestors
+NTP tyme synchronization
+A.
+
+Pass-the-Ticket attack
+
+B.
+
+Kerberoasting
+
+C.
+
+Brute-force or password-spraying attack followed by a successful compromise
+
+D.
+
+Golden Ticket generation
+
+Mostrar pista
+
+
+
+
 # As I'm writing a different kind of format for my guide I should wrrite the core concpets and how to use it.. That is for what obsidan truly is for. Write down what it is and then how to use it. if you are adding some external information make it for follow up
 
 structure
